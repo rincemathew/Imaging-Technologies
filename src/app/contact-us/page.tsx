@@ -164,21 +164,7 @@ function page() {
                 </div>
             </section>
 
-            {/* <section className="flex justify-center w-full py-16">
-                <div className="w-full md:w-5/6 px-4">
-
-                    <div className="overflow-hidden rounded-3xl shadow-lg border border-gray-200">
-                        <iframe
-                            src="https://maps.google.com/maps?q=Kochi,%20Kerala&t=&z=13&ie=UTF8&iwloc=&output=embed"
-                            width="100%"
-                            height="450"
-                            loading="lazy"
-                            className="border-0 w-full"
-                        />
-                    </div>
-
-                </div>
-            </section> */}
+           
 
             <section className="flex justify-center w-full py-16">
                 <div className="w-full md:w-5/6 px-4">
@@ -197,7 +183,7 @@ function page() {
                             </span>
 
                             <h3 className="text-xl font-bold mt-2">
-                                Kochi Headquarters
+                                Office
                             </h3>
 
                             <p className="text-gray-600 mt-2 mb-4">
