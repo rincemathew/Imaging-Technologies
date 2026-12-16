@@ -24,7 +24,7 @@ function page() {
                 </div>
             </section>
 
-            <section className="flex justify-center w-full py-16">
+            <section  id="contact-form" className="flex justify-center w-full py-16">
                 <div className="w-full md:w-5/6 px-4 grid grid-cols-1 lg:grid-cols-12 gap-8">
 
                     {/* Contact Info */}
@@ -41,6 +41,7 @@ function page() {
                                 <div>
                                     <h3 className="font-bold text-xl mb-2">Phone</h3>
                                     <p>Sales: +91 95442 66923</p>
+                                    <p>Sales: +91 95442 66925</p>
                                     <p>Support: +91 70120 16663</p>
                                 </div>
                             </div>

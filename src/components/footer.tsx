@@ -97,7 +97,7 @@ export default function Footer() {
             </a>
 
             <a
-              href="#"
+              href="https://www.instagram.com/imaging_technology_" target="_blank" rel="noopener noreferrer"
               className="w-10 h-10 rounded-full bg-(--main-color) text-white flex items-center justify-center hover:scale-110 transition"
             >
               <FaInstagram />

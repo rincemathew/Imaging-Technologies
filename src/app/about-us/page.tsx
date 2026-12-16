@@ -135,11 +135,12 @@ export default function page() {
 
                             <div className="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-[var(--main-color-light)] mb-6">
                                 <Image
-                                    src="/images/sudheesh-kumar.jpg"
+                                    src="/images/sudeesh.jpeg"
                                     alt="Sudheesh Kumar A"
                                     width={300}
                                     height={300}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-cover object-center"
+                                    style={{ objectPosition: "center 0%" }}
                                 />
                             </div>
 
@@ -174,11 +175,12 @@ export default function page() {
 
                             <div className="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-[var(--main-color-light)] mb-6">
                                 <Image
-                                    src="/images/jobish.jpg"
+                                    src="/images/jobish.jpeg"
                                     alt="Jobish"
                                     width={300}
                                     height={300}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-cover object-center"
+                                    style={{ objectPosition: "center 0%" }}
                                 />
                             </div>
 

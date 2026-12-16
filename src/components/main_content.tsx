@@ -35,9 +35,12 @@ export default function MainContent() {
 
             <div className="flex flex-col sm:flex-row gap-4">
 
-              <button className="bg-(--main-color) text-white px-6 py-3 rounded-lg font-medium hover:opacity-90 transition">
-                📞 Contact Us
-              </button>
+              <a
+  href="/contact-us#contact-form"
+  className="inline-block bg-(--main-color) text-white px-6 py-3 rounded-lg font-medium hover:opacity-90 transition"
+>
+  📞 Contact Us
+</a>
 
               {/* <button className="bg-white border border-[var(--main-color)] text-[var(--main-color)] px-6 py-3 rounded-lg font-medium hover:bg-[var(--main-color)] hover:text-white transition">
                 📩 Request Quote
@@ -117,12 +120,12 @@ export default function MainContent() {
             {/* Konica Minolta */}
             <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-200 flex flex-col">
 
-              <div className="h-64 relative">
+              <div className="h-64 relative items-center justify-center scale-50">
                 <Image
-                  src="/images/konica-minolta.jpg"
+                  src="/images/konica_minolta_logo.png"
                   alt="Konica Minolta"
                   fill
-                  className="object-cover"
+                  className="w-full h-full object-contain"
                 />
               </div>
 
@@ -163,8 +166,13 @@ export default function MainContent() {
             {/* Medion */}
             <div className="bg-white rounded-2xl overflow-hidden shadow-md border border-gray-200 flex flex-col">
 
-              <div className="h-64 flex items-center justify-center bg-(--background-light)">
-                <span className="text-8xl">🏥</span>
+              <div className="h-64 relative">
+                <Image
+                  src="/images/medion_healthcare_logo.jpg"
+                  alt="Medion Healthcare Pvt Ltd"
+                  fill
+                  className="w-full h-full object-cover scale-90"
+                />
               </div>
 
               <div className="p-6 flex-grow">
