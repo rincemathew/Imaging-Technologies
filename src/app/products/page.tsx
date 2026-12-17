@@ -1,4 +1,6 @@
 "use client";
+import { useRouter } from "next/navigation";
+
 
 import React, { useState } from "react";
 import Image from "next/image";
@@ -44,6 +46,7 @@ const products: Product[] = [
 ];
 
 function ProductCard({ product }: { product: Product }) {
+
     return (
         <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300">
             <div className="bg-[var(--background-light)] p-8">
@@ -74,6 +77,7 @@ function ProductCard({ product }: { product: Product }) {
 }
 
 function Page() {
+    const router = useRouter();
     const [active, setActive] = useState<Category>("All Products");
 
     const filtered =
@@ -184,7 +188,9 @@ function Page() {
                             solution based on your specialty and patient load.
                         </p>
 
-                        <button className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold">
+                        <button
+                        onClick={() => router.push("/contact-us#contact-form")}
+                         className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold cursor-pointer">
                             Book Free Consultation
                         </button>
                     </div>

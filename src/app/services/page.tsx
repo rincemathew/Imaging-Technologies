@@ -118,7 +118,7 @@ export default function HomePage() {
 
           <div className="flex flex-wrap justify-center gap-4">
             <Link
-              href="/contact"
+              href="/contact-us#contact-form"
               className="bg-[var(--main-color)] text-white px-8 py-4 rounded-xl font-bold hover:opacity-90 transition"
             >
               Contact our service team

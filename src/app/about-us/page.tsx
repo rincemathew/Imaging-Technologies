@@ -1,13 +1,16 @@
+"use client";
 import React from 'react'
 import Image from "next/image";
 import { MdEngineering } from "react-icons/md";
 import { MdOutlineInstallDesktop } from "react-icons/md";
 import { RiTeamFill } from "react-icons/ri";
 import { RiCustomerService2Fill } from "react-icons/ri";
+import { useRouter } from "next/navigation";
 
 
 
 export default function page() {
+    const router = useRouter();
     return (
         <div>
             {/* About Us Hero */}
@@ -464,11 +467,15 @@ export default function page() {
 
                             <div className="flex flex-col sm:flex-row justify-center gap-4">
 
-                                <button className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold hover:scale-105 transition-all duration-300">
+                                <button
+                                onClick={() => router.push("/contact-us#contact-form")}
+                                 className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold cursor-pointer hover:scale-105 transition-all duration-300">
                                     Book Free Consultation
                                 </button>
 
-                                <button className="border-2 border-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-[var(--main-color)] transition-all duration-300">
+                                <button
+                                onClick={() => router.push("/services#services")}
+                                 className="border-2 border-white px-8 py-4 rounded-xl font-bold cursor-pointer hover:bg-white hover:text-[var(--main-color)] transition-all duration-300">
                                     View Our Solutions
                                 </button>
 
