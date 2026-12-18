@@ -1,4 +1,5 @@
 import React from 'react'
+import ContactForm from '../../components/ContactForm'
 
 function page() {
     return (
@@ -24,7 +25,7 @@ function page() {
                 </div>
             </section>
 
-            <section  id="contact-form" className="flex justify-center w-full py-16">
+            <section id="contact-form" className="flex justify-center w-full py-16">
                 <div className="w-full md:w-5/6 px-4 grid grid-cols-1 lg:grid-cols-12 gap-8">
 
                     {/* Contact Info */}
@@ -58,7 +59,6 @@ function page() {
                                 <div>
                                     <h3 className="font-bold text-xl mb-2">Email</h3>
                                     <p>service.imaging@gmail.com</p>
-                                    {/* <p>support@imagingtechnology.in</p> */}
                                 </div>
                             </div>
                         </div>
@@ -102,70 +102,19 @@ function page() {
 
                     {/* Contact Form */}
                     <div className="lg:col-span-7">
-
                         <div className="bg-white p-8 rounded-3xl shadow-lg border border-gray-200">
 
                             <h2 className="text-3xl font-bold text-[var(--main-color)] mb-8">
                                 Send a Message
                             </h2>
 
-                            <form className="space-y-6">
-
-                                <div className="grid md:grid-cols-2 gap-6">
-
-                                    <input
-                                        type="text"
-                                        placeholder="Full Name"
-                                        className="border border-gray-300 rounded-xl p-4 focus:outline-none focus:border-[var(--main-color)]"
-                                    />
-
-                                    <input
-                                        type="text"
-                                        placeholder="Hospital / Clinic"
-                                        className="border border-gray-300 rounded-xl p-4 focus:outline-none focus:border-[var(--main-color)]"
-                                    />
-
-                                </div>
-
-                                <div className="grid md:grid-cols-2 gap-6">
-
-                                    <input
-                                        type="tel"
-                                        placeholder="Phone Number"
-                                        className="border border-gray-300 rounded-xl p-4 focus:outline-none focus:border-[var(--main-color)]"
-                                    />
-
-                                    <input
-                                        type="email"
-                                        placeholder="Email Address"
-                                        className="border border-gray-300 rounded-xl p-4 focus:outline-none focus:border-[var(--main-color)]"
-                                    />
-
-                                </div>
-
-                                <textarea
-                                    rows={5}
-                                    placeholder="How can we help you?"
-                                    className="w-full border border-gray-300 rounded-xl p-4 focus:outline-none focus:border-[var(--main-color)]"
-                                />
-
-                                <button
-                                    type="submit"
-                                    className="w-full bg-[var(--main-color)] text-white py-4 rounded-xl font-bold hover:opacity-90 transition"
-                                >
-                                    Submit Request
-                                </button>
-
-                            </form>
+                            <ContactForm />
 
                         </div>
-
                     </div>
 
                 </div>
             </section>
-
-           
 
             <section className="flex justify-center w-full py-16">
                 <div className="w-full md:w-5/6 px-4">
@@ -195,6 +144,7 @@ function page() {
                             <a
                                 href="https://maps.google.com/?q=Kochi,Kerala"
                                 target="_blank"
+                                rel="noopener noreferrer"
                                 className="inline-block bg-[var(--main-color)] text-white px-4 py-2 rounded-lg"
                             >
                                 Open in Google Maps
