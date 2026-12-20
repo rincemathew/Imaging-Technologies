@@ -1,0 +1,56 @@
+{
+  "categories": [
+    {
+      "id": "radiology",
+      "name": "Radiology",
+      "products": [
+        {
+          "id": "x-ray",
+          "image": "https://example.com/images/x-ray.png",
+          "name": "X-Ray Machine",
+          "features": [
+            "Feature 1",
+            "Feature 2",
+            "Feature 3"
+          ]
+        },
+        {
+          "id": "c-arm",
+          "image": "https://example.com/images/c-arm.png",
+          "name": "C-Arm",
+          "features": [
+            "Feature 1",
+            "Feature 2",
+            "Feature 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "critical-care",
+      "name": "Critical Care",
+      "products": [
+        {
+          "id": "multi-para-monitor",
+          "image": "https://example.com/images/multi-para-monitor.png",
+          "name": "Multi Para Monitor",
+          "features": [
+            "Feature 1",
+            "Feature 2",
+            "Feature 3"
+          ]
+        },
+        {
+          "id": "ecg-machine",
+          "image": "https://example.com/images/ecg-machine.png",
+          "name": "ECG Machine",
+          "features": [
+            "Feature 1",
+            "Feature 2",
+            "Feature 3"
+          ]
+        }
+      ]
+    }
+  ]
+}
