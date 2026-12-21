@@ -1,0 +1,59 @@
+{
+  "categories": [
+    {
+      "id": "mobile-dr",
+      "name": "Mobile Digital Radiography System",
+      "products": [
+        {
+          "id": "mi-70hf-movx-dr",
+          "image": "/images/products/mi-70hf.png",
+          "name": "Mi 70HF MOVX DR",
+          "application": "Engineered for precision and maneuverability, delivering exceptional imaging quality at the point of care.",
+          "features": [
+            "Output: 3.5 / 4.2 KW (High Frequency)",
+            "mA range: 70 mA & 100 mA",
+            "kV range: 40 – 100 KV",
+            "Stand type: Spring balanced",
+            "DR system: 14 x 17 Konica Minolta",
+            "Console: 14\" touch screen",
+            "Sleek design with compact footprint",
+            "Smooth movement and precise positioning"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-arm",
+      "name": "C-Arm",
+      "products": [
+        {
+          "id": "mobile-c-arm",
+          "image": "/images/products/c-arm.png",
+          "name": "Mobile C-Arm",
+          "application": "",
+          "features": ["Feature 1", "Feature 2", "Feature 3"]
+        }
+      ]
+    },
+    {
+      "id": "critical-care",
+      "name": "Critical Care",
+      "products": [
+        {
+          "id": "multi-para-monitor",
+          "image": "/images/products/multi-para-monitor.png",
+          "name": "Multi Para Monitor",
+          "application": "",
+          "features": ["Feature 1", "Feature 2", "Feature 3"]
+        },
+        {
+          "id": "ecg-machine",
+          "image": "/images/products/ecg-machine.png",
+          "name": "ECG Machine",
+          "application": "",
+          "features": ["Feature 1", "Feature 2", "Feature 3"]
+        }
+      ]
+    }
+  ]
+}

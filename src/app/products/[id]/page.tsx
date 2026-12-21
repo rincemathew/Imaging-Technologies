@@ -1,224 +1,142 @@
-import React from 'react'
-import Image from 'next/image'
+import Image from "next/image";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { allProducts, getProductById } from "../../../../lib/products";
 
-function page() {
+export function generateStaticParams() {
+    return allProducts.map((p) => ({ id: p.id }));
+}
+
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}) {
+    const { id } = await params;
+    const product = getProductById(id);
+    return {
+        title: product ? `${product.name} | Imaging Technology` : "Product not found",
+        description: product?.application || undefined,
+    };
+}
+
+export default async function ProductDetailPage({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}) {
+    const { id } = await params;
+    const product = getProductById(id);
+
+    if (!product) notFound();
+
+    const features = product.features ?? [];
+    const application = product.application?.trim();
+
     return (
         <div>
-            {/* Product Hero Section */}
-            <section className="flex justify-center w-full py-20">
-                <div className="w-full md:w-5/6 px-4">
+            {/* Hero */}
+            <section className="w-full bg-[var(--background-light)] py-16 md:py-24">
+                <div className="w-full md:w-5/6 mx-auto px-4">
+                    <Link
+                        href="/products"
+                        className="inline-flex items-center gap-1 text-[var(--main-color)] font-medium mb-10"
+                    >
+                        <span className="material-symbols-outlined">arrow_back</span>
+                        All products
+                    </Link>
 
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
-
-                        <div className="bg-[var(--background-light)] rounded-3xl p-8">
+                        {/* Image */}
+                        <div className="bg-white rounded-[40px] border border-gray-200 shadow-sm p-8 md:p-12">
                             <Image
-                                src="/images/products/mi-70hf.png"
-                                alt="Mi 70HF MOVX DR"
+                                src={product.image}
+                                alt={product.name}
                                 width={800}
                                 height={800}
-                                className="w-full h-auto object-contain"
+                                priority
+                                className="w-full h-auto max-h-[480px] object-contain"
                             />
                         </div>
 
+                        {/* Details */}
                         <div>
-
-                            <span className="bg-[var(--main-color-light)] text-[var(--main-color)] px-4 py-2 rounded-full text-sm font-semibold">
-                                Mobile Digital Radiography System
+                            <span className="inline-block bg-[var(--main-color-light)] text-[var(--main-color)] px-4 py-2 rounded-full text-sm font-semibold">
+                                {product.categoryName}
                             </span>
 
-                            <h1 className="text-5xl font-bold mt-6 mb-6">
-                                Mi 70HF MOVX DR
+                            <h1 className="text-4xl md:text-5xl font-bold mt-6 mb-6 leading-tight">
+                                {product.name}
                             </h1>
 
-                            <p className="text-lg text-gray-600 leading-relaxed mb-8">
-                                Engineered for precision and maneuverability,
-                                delivering exceptional imaging quality at the point of care.
-                            </p>
+                            {application && (
+                                <p className="text-lg text-gray-600 leading-relaxed mb-8 border-l-4 border-[var(--main-color)] pl-5">
+                                    {application}
+                                </p>
+                            )}
 
-                            <div className="flex flex-col sm:flex-row gap-4">
-
-                                <button className="bg-[var(--main-color)] text-white px-8 py-4 rounded-xl font-semibold">
-                                    Request Consultation
-                                </button>
-
-                                <button className="border border-[var(--main-color)] text-[var(--main-color)] px-8 py-4 rounded-xl font-semibold">
-                                    Download Brochure
-                                </button>
-
-                            </div>
-
+                            <Link
+                                href="/contact-us#contact-form"
+                                className="inline-flex items-center gap-2 bg-[var(--main-color)] text-white px-8 py-4 rounded-xl font-semibold hover:opacity-90 transition"
+                            >
+                                Request Consultation
+                                <span className="material-symbols-outlined">arrow_forward</span>
+                            </Link>
                         </div>
-
                     </div>
-
-                </div>
-            </section>
-
-            {/* Technical Specifications */}
-            <section className="flex justify-center w-full py-12">
-                <div className="w-full md:w-5/6 px-4">
-
-                    <h2 className="text-4xl font-bold mb-8">
-                        Technical Specifications
-                    </h2>
-
-                    <div className="bg-white rounded-3xl border border-gray-200 overflow-hidden">
-
-                        <div className="grid md:grid-cols-2">
-
-                            <div className="p-6 border-b md:border-r">
-                                <div className="text-gray-500">Output</div>
-                                <div className="font-semibold mt-1">
-                                    3.5 / 4.2 KW (High Frequency)
-                                </div>
-                            </div>
-
-                            <div className="p-6 border-b">
-                                <div className="text-gray-500">mA Range</div>
-                                <div className="font-semibold mt-1">
-                                    70 mA & 100 mA
-                                </div>
-                            </div>
-
-                            <div className="p-6 border-b md:border-r">
-                                <div className="text-gray-500">kV Range</div>
-                                <div className="font-semibold mt-1">
-                                    40 – 100 KV
-                                </div>
-                            </div>
-
-                            <div className="p-6 border-b">
-                                <div className="text-gray-500">Stand Type</div>
-                                <div className="font-semibold mt-1">
-                                    Spring Balanced
-                                </div>
-                            </div>
-
-                            <div className="p-6 md:border-r">
-                                <div className="text-gray-500">DR System</div>
-                                <div className="font-semibold mt-1">
-                                    14 x 17 Konica Minolta
-                                </div>
-                            </div>
-
-                            <div className="p-6">
-                                <div className="text-gray-500">Console</div>
-                                <div className="font-semibold mt-1">
-                                    14&quot; Touch Screen
-                                </div>
-                            </div>
-
-                        </div>
-
-                    </div>
-
                 </div>
             </section>
 
             {/* Key Features */}
-            <section className="flex justify-center w-full py-12 bg-[var(--background-light)]">
-                <div className="w-full md:w-5/6 px-4">
-
-                    <h2 className="text-4xl font-bold mb-10">
-                        Key Features
-                    </h2>
-
-                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-
-                        <div className="bg-white rounded-3xl p-6 shadow-sm">
-                            <div className="w-14 h-14 rounded-full bg-[var(--main-color-light)] flex items-center justify-center mb-4">
-                                <span className="material-symbols-outlined text-[var(--main-color)]">
-                                    design_services
-                                </span>
-                            </div>
-
-                            <h3 className="font-bold text-xl mb-2">
-                                Sleek Design
-                            </h3>
-
-                            <p className="text-gray-600">
-                                Compact footprint with premium medical-grade design.
-                            </p>
+            {features.length > 0 && (
+                <section className="w-full py-16 md:py-20">
+                    <div className="w-full md:w-5/6 mx-auto px-4">
+                        <div className="mb-10">
+                            <h2 className="text-4xl font-bold">Key Features</h2>
+                            <div className="w-16 h-1 bg-[var(--main-color)] rounded-full mt-4" />
                         </div>
 
-                        <div className="bg-white rounded-3xl p-6 shadow-sm">
-                            <div className="w-14 h-14 rounded-full bg-[var(--main-color-light)] flex items-center justify-center mb-4">
-                                <span className="material-symbols-outlined text-[var(--main-color)]">
-                                    local_shipping
-                                </span>
-                            </div>
+                        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                            {features.map((feature, i) => (
+                                <div
+                                    key={`${i}-${feature}`}
+                                    className="flex items-start gap-4 bg-white rounded-2xl border border-gray-200 p-5 shadow-sm hover:shadow-md hover:border-[var(--main-color)] transition"
+                                >
+                                    <div className="shrink-0 w-10 h-10 rounded-full bg-[var(--main-color-light)] flex items-center justify-center">
+                                        <span className="material-symbols-outlined text-[var(--main-color)] text-xl">
+                                            check
+                                        </span>
+                                    </div>
 
-                            <h3 className="font-bold text-xl mb-2">
-                                Easy Mobility
-                            </h3>
-
-                            <p className="text-gray-600">
-                                Smooth movement and precise positioning.
-                            </p>
+                                    <p className="font-medium pt-1.5">{feature}</p>
+                                </div>
+                            ))}
                         </div>
-
-                        <div className="bg-white rounded-3xl p-6 shadow-sm">
-                            <div className="w-14 h-14 rounded-full bg-[var(--main-color-light)] flex items-center justify-center mb-4">
-                                <span className="material-symbols-outlined text-[var(--main-color)]">
-                                    tune
-                                </span>
-                            </div>
-
-                            <h3 className="font-bold text-xl mb-2">
-                                Precision Control
-                            </h3>
-
-                            <p className="text-gray-600">
-                                Accurate exposure parameter selection.
-                            </p>
-                        </div>
-
-                        <div className="bg-white rounded-3xl p-6 shadow-sm">
-                            <div className="w-14 h-14 rounded-full bg-[var(--main-color-light)] flex items-center justify-center mb-4">
-                                <span className="material-symbols-outlined text-[var(--main-color)]">
-                                    touch_app
-                                </span>
-                            </div>
-
-                            <h3 className="font-bold text-xl mb-2">
-                                Touch Interface
-                            </h3>
-
-                            <p className="text-gray-600">
-                                Intuitive APR selection and operation.
-                            </p>
-                        </div>
-
                     </div>
+                </section>
+            )}
 
-                </div>
-            </section>
-
-            {/* Clinical Applications */}
-            <section className="flex justify-center w-full py-20">
-                <div className="w-full md:w-5/6 px-4">
-
+            {/* CTA */}
+            <section className="w-full pb-20">
+                <div className="w-full md:w-5/6 mx-auto px-4">
                     <div className="bg-[var(--main-color)] rounded-[40px] text-center text-white p-12">
-
-                        <h2 className="text-4xl font-bold mb-4">
-                            Clinical Applications
+                        <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                            Interested in {product.name}?
                         </h2>
 
-                        <p className="max-w-3xl mx-auto text-lg text-white/90 mb-8">
-                            Ideal for Bedside X-Ray, Emergency Departments,
-                            Radiology Rooms and Veterinary Applications.
+                        <p className="max-w-2xl mx-auto text-white/90 mb-8">
+                            Talk to our team for pricing, installation and service support.
                         </p>
 
-                        <button className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold">
+                        <Link
+                            href="/contact-us#contact-form"
+                            className="inline-block bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold"
+                        >
                             Contact Our Team
-                        </button>
-
+                        </Link>
                     </div>
-
                 </div>
             </section>
         </div>
-    )
+    );
 }
-
-export default page

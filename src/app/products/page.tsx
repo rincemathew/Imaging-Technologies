@@ -3,12 +3,14 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import data from "../../data/product.json";
+import Link from "next/link";
+import data from "../../../data/product.json";
 
 type JsonProduct = {
     id: string;
     image: string;
     name: string;
+    application?: string;
     features: string[];
 };
 
@@ -23,8 +25,9 @@ type Product = JsonProduct & {
     categoryName: string;
 };
 
-const categories: JsonCategory[] = (data as { categories: JsonCategory[] })
-    .categories;
+const categories: JsonCategory[] = (
+    data as unknown as { categories: JsonCategory[] }
+).categories;
 
 // Flatten all categories into one list of products
 const allProducts: Product[] = categories.flatMap((c) =>
@@ -55,7 +58,7 @@ function ProductCard({ product }: { product: Product }) {
             </div>
 
             <div className="p-6 flex flex-col flex-1">
-                <span className="bg-[var(--main-color-light)] text-[var(--main-color)] px-3 py-1 rounded-full text-xs font-semibold uppercase w-fit">
+                <span className="bg-[var(--main-color-light)] text-[var(--main-color)] px-3 py-1 rounded-full text-xs font-semibold uppercase w-fit max-w-full leading-snug">
                     {product.categoryName}
                 </span>
 
@@ -79,9 +82,14 @@ function ProductCard({ product }: { product: Product }) {
                     </ul>
                 )}
 
-                <button className="mt-auto self-start bg-[var(--main-color)] text-white px-5 py-3 rounded-xl hover:opacity-90">
-                    View Details
-                </button>
+                <div className="mt-auto pt-6">
+                    <Link
+                        href={`/products/${product.id}`}
+                        className="inline-block bg-[var(--main-color)] text-white px-5 py-3 rounded-xl hover:opacity-90"
+                    >
+                        View Details
+                    </Link>
+                </div>
             </div>
         </div>
     );
@@ -149,15 +157,15 @@ function Page() {
                                             key={tab.id}
                                             onClick={() => setActive(tab.id)}
                                             aria-pressed={isActive}
-                                            className={`flex items-center justify-between gap-4 whitespace-nowrap px-5 py-3 rounded-xl text-left font-medium transition ${
+                                            className={`flex items-center justify-between gap-4 shrink-0 lg:shrink whitespace-nowrap lg:whitespace-normal px-5 py-3 rounded-xl text-left font-medium transition ${
                                                 isActive
                                                     ? "bg-[var(--main-color)] text-white"
                                                     : "bg-[var(--background-light)] hover:bg-[var(--main-color-light)]"
                                             }`}
                                         >
-                                            <span>{tab.name}</span>
+                                            <span className="lg:break-words lg:min-w-0">{tab.name}</span>
                                             <span
-                                                className={`text-xs px-2 py-0.5 rounded-full ${
+                                                className={`text-xs px-2 py-0.5 rounded-full shrink-0 ${
                                                     isActive
                                                         ? "bg-white/20"
                                                         : "bg-white text-gray-500"
