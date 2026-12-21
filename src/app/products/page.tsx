@@ -1,54 +1,49 @@
 "use client";
-import { useRouter } from "next/navigation";
-
 
 import React, { useState } from "react";
 import Image from "next/image";
+import { useRouter } from "next/navigation";
+import data from "../../data/product.json";
 
-const categories = ["All Products", "DR Systems", "C-Arms", "X-Ray Rooms"] as const;
-
-type Category = (typeof categories)[number];
-
-type Product = {
-    id: number;
-    category: Exclude<Category, "All Products">;
-    name: string;
-    description: string;
+type JsonProduct = {
+    id: string;
     image: string;
+    name: string;
+    features: string[];
 };
 
-// Sample data: replace names, descriptions and images with your real products
-const products: Product[] = [
-    {
-        id: 1,
-        category: "DR Systems",
-        name: "Konica Minolta AeroDR",
-        description:
-            "High-resolution wireless digital radiography panel with exceptional image quality.",
-        image: "/images/about-us-main.png",
-    },
-    {
-        id: 2,
-        category: "C-Arms",
-        name: "Mobile C-Arm System",
-        description:
-            "Flat panel detector C-Arm for reliable intraoperative imaging.",
-        image: "/images/about-us-main.png",
-    },
-    {
-        id: 3,
-        category: "X-Ray Rooms",
-        name: "Digital X-Ray Room",
-        description:
-            "Complete fixed X-ray room solution with high-frequency generator.",
-        image: "/images/about-us-main.png",
-    },
-];
+type JsonCategory = {
+    id: string;
+    name: string;
+    products: JsonProduct[];
+};
+
+type Product = JsonProduct & {
+    categoryId: string;
+    categoryName: string;
+};
+
+const categories: JsonCategory[] = (data as { categories: JsonCategory[] })
+    .categories;
+
+// Flatten all categories into one list of products
+const allProducts: Product[] = categories.flatMap((c) =>
+    c.products.map((p) => ({
+        ...p,
+        categoryId: c.id,
+        categoryName: c.name,
+    }))
+);
+
+const ALL = "all";
+const MAX_FEATURES = 4;
 
 function ProductCard({ product }: { product: Product }) {
+    const shown = product.features.slice(0, MAX_FEATURES);
+    const extra = product.features.length - shown.length;
 
     return (
-        <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300">
+        <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
             <div className="bg-[var(--background-light)] p-8">
                 <Image
                     src={product.image}
@@ -59,16 +54,32 @@ function ProductCard({ product }: { product: Product }) {
                 />
             </div>
 
-            <div className="p-6">
-                <span className="bg-[var(--main-color-light)] text-[var(--main-color)] px-3 py-1 rounded-full text-xs font-semibold uppercase">
-                    {product.category}
+            <div className="p-6 flex flex-col flex-1">
+                <span className="bg-[var(--main-color-light)] text-[var(--main-color)] px-3 py-1 rounded-full text-xs font-semibold uppercase w-fit">
+                    {product.categoryName}
                 </span>
 
                 <h3 className="text-2xl font-bold mt-4">{product.name}</h3>
 
-                <p className="text-gray-600 mt-3">{product.description}</p>
+                {shown.length > 0 && (
+                    <ul className="mt-3 space-y-2 text-gray-600">
+                        {shown.map((f) => (
+                            <li key={f} className="flex gap-2 items-start">
+                                <span className="material-symbols-outlined text-[var(--main-color)] text-xl">
+                                    check_circle
+                                </span>
+                                <span>{f}</span>
+                            </li>
+                        ))}
+                        {extra > 0 && (
+                            <li className="text-sm text-gray-500 pl-7">
+                                +{extra} more features
+                            </li>
+                        )}
+                    </ul>
+                )}
 
-                <button className="mt-6 bg-[var(--main-color)] text-white px-5 py-3 rounded-xl hover:opacity-90">
+                <button className="mt-auto self-start bg-[var(--main-color)] text-white px-5 py-3 rounded-xl hover:opacity-90">
                     View Details
                 </button>
             </div>
@@ -78,17 +89,21 @@ function ProductCard({ product }: { product: Product }) {
 
 function Page() {
     const router = useRouter();
-    const [active, setActive] = useState<Category>("All Products");
+    const [active, setActive] = useState<string>(ALL);
 
     const filtered =
-        active === "All Products"
-            ? products
-            : products.filter((p) => p.category === active);
+        active === ALL
+            ? allProducts
+            : allProducts.filter((p) => p.categoryId === active);
 
-    const countFor = (cat: Category) =>
-        cat === "All Products"
-            ? products.length
-            : products.filter((p) => p.category === cat).length;
+    const tabs = [
+        { id: ALL, name: "All Products", count: allProducts.length },
+        ...categories.map((c) => ({
+            id: c.id,
+            name: c.name,
+            count: c.products.length,
+        })),
+    ];
 
     return (
         <div>
@@ -123,17 +138,16 @@ function Page() {
                                 Categories
                             </h2>
 
-                            {/* Mobile: horizontal scroll. Desktop: vertical list */}
                             <nav
                                 aria-label="Product categories"
                                 className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible bg-white lg:border lg:border-gray-200 lg:rounded-2xl lg:p-3 pb-2 lg:pb-3"
                             >
-                                {categories.map((cat) => {
-                                    const isActive = active === cat;
+                                {tabs.map((tab) => {
+                                    const isActive = active === tab.id;
                                     return (
                                         <button
-                                            key={cat}
-                                            onClick={() => setActive(cat)}
+                                            key={tab.id}
+                                            onClick={() => setActive(tab.id)}
                                             aria-pressed={isActive}
                                             className={`flex items-center justify-between gap-4 whitespace-nowrap px-5 py-3 rounded-xl text-left font-medium transition ${
                                                 isActive
@@ -141,7 +155,7 @@ function Page() {
                                                     : "bg-[var(--background-light)] hover:bg-[var(--main-color-light)]"
                                             }`}
                                         >
-                                            <span>{cat}</span>
+                                            <span>{tab.name}</span>
                                             <span
                                                 className={`text-xs px-2 py-0.5 rounded-full ${
                                                     isActive
@@ -149,7 +163,7 @@ function Page() {
                                                         : "bg-white text-gray-500"
                                                 }`}
                                             >
-                                                {countFor(cat)}
+                                                {tab.count}
                                             </span>
                                         </button>
                                     );
@@ -163,7 +177,10 @@ function Page() {
                         {filtered.length > 0 ? (
                             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
                                 {filtered.map((product) => (
-                                    <ProductCard key={product.id} product={product} />
+                                    <ProductCard
+                                        key={`${product.categoryId}-${product.id}`}
+                                        product={product}
+                                    />
                                 ))}
                             </div>
                         ) : (
@@ -189,8 +206,9 @@ function Page() {
                         </p>
 
                         <button
-                        onClick={() => router.push("/contact-us#contact-form")}
-                         className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold cursor-pointer">
+                            onClick={() => router.push("/contact-us#contact-form")}
+                            className="bg-white text-[var(--main-color)] px-8 py-4 rounded-xl font-bold cursor-pointer"
+                        >
                             Book Free Consultation
                         </button>
                     </div>

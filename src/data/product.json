@@ -6,7 +6,7 @@
       "products": [
         {
           "id": "x-ray",
-          "image": "https://example.com/images/x-ray.png",
+          "image": "/images/logo.png",
           "name": "X-Ray Machine",
           "features": [
             "Feature 1",
@@ -16,7 +16,7 @@
         },
         {
           "id": "c-arm",
-          "image": "https://example.com/images/c-arm.png",
+          "image": "/images/logo.png",
           "name": "C-Arm",
           "features": [
             "Feature 1",
@@ -32,7 +32,7 @@
       "products": [
         {
           "id": "multi-para-monitor",
-          "image": "https://example.com/images/multi-para-monitor.png",
+          "image": "/images/logo.png",
           "name": "Multi Para Monitor",
           "features": [
             "Feature 1",
@@ -42,7 +42,7 @@
         },
         {
           "id": "ecg-machine",
-          "image": "https://example.com/images/ecg-machine.png",
+          "image": "/images/logo.png",
           "name": "ECG Machine",
           "features": [
             "Feature 1",
