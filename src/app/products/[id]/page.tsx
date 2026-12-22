@@ -46,6 +46,10 @@ export default async function ProductDetailPage({
                         All products
                     </Link>
 
+                    <p className="text-sm text-gray-500 -mt-6 mb-8">
+                        {product.categoryName} / {product.subcategoryName}
+                    </p>
+
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
                         {/* Image */}
                         <div className="bg-white rounded-[40px] border border-gray-200 shadow-sm p-8 md:p-12">
@@ -62,7 +66,7 @@ export default async function ProductDetailPage({
                         {/* Details */}
                         <div>
                             <span className="inline-block bg-[var(--main-color-light)] text-[var(--main-color)] px-4 py-2 rounded-full text-sm font-semibold">
-                                {product.categoryName}
+                                {product.subcategoryName}
                             </span>
 
                             <h1 className="text-4xl md:text-5xl font-bold mt-6 mb-6 leading-tight">

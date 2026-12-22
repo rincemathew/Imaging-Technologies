@@ -2,41 +2,9 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import Link from "next/link";
-import data from "../../../data/product.json";
-
-type JsonProduct = {
-    id: string;
-    image: string;
-    name: string;
-    application?: string;
-    features: string[];
-};
-
-type JsonCategory = {
-    id: string;
-    name: string;
-    products: JsonProduct[];
-};
-
-type Product = JsonProduct & {
-    categoryId: string;
-    categoryName: string;
-};
-
-const categories: JsonCategory[] = (
-    data as unknown as { categories: JsonCategory[] }
-).categories;
-
-// Flatten all categories into one list of products
-const allProducts: Product[] = categories.flatMap((c) =>
-    c.products.map((p) => ({
-        ...p,
-        categoryId: c.id,
-        categoryName: c.name,
-    }))
-);
+import { useRouter } from "next/navigation";
+import { categories, allProducts, type Product } from "../../../lib/products";
 
 const ALL = "all";
 const MAX_FEATURES = 4;
@@ -59,7 +27,7 @@ function ProductCard({ product }: { product: Product }) {
 
             <div className="p-6 flex flex-col flex-1">
                 <span className="bg-[var(--main-color-light)] text-[var(--main-color)] px-3 py-1 rounded-full text-xs font-semibold uppercase w-fit max-w-full leading-snug">
-                    {product.categoryName}
+                    {product.subcategoryName}
                 </span>
 
                 <h3 className="text-2xl font-bold mt-4">{product.name}</h3>
@@ -95,23 +63,53 @@ function ProductCard({ product }: { product: Product }) {
     );
 }
 
+function NavButton({
+    label,
+    count,
+    active,
+    onClick,
+    level,
+}: {
+    label: string;
+    count: number;
+    active: boolean;
+    onClick: () => void;
+    level: "top" | "sub";
+}) {
+    return (
+        <button
+            onClick={onClick}
+            aria-pressed={active}
+            className={`flex items-center justify-between gap-4 shrink-0 lg:shrink whitespace-nowrap lg:whitespace-normal px-5 py-3 rounded-xl text-left transition ${
+                level === "top" ? "font-semibold" : "font-medium text-sm lg:ml-5"
+            } ${
+                active
+                    ? "bg-[var(--main-color)] text-white"
+                    : "bg-[var(--background-light)] hover:bg-[var(--main-color-light)]"
+            }`}
+        >
+            <span className="lg:break-words lg:min-w-0">{label}</span>
+            <span
+                className={`text-xs px-2 py-0.5 rounded-full shrink-0 ${
+                    active ? "bg-white/20" : "bg-white text-gray-500"
+                }`}
+            >
+                {count}
+            </span>
+        </button>
+    );
+}
+
 function Page() {
     const router = useRouter();
-    const [active, setActive] = useState<string>(ALL);
+    // "all" | "cat:<categoryId>" | "sub:<categoryId>/<subcategoryId>"
+    const [filter, setFilter] = useState<string>(ALL);
 
-    const filtered =
-        active === ALL
-            ? allProducts
-            : allProducts.filter((p) => p.categoryId === active);
-
-    const tabs = [
-        { id: ALL, name: "All Products", count: allProducts.length },
-        ...categories.map((c) => ({
-            id: c.id,
-            name: c.name,
-            count: c.products.length,
-        })),
-    ];
+    const filtered = allProducts.filter((p) => {
+        if (filter === ALL) return true;
+        if (filter.startsWith("cat:")) return `cat:${p.categoryId}` === filter;
+        return `sub:${p.categoryId}/${p.subcategoryId}` === filter;
+    });
 
     return (
         <div>
@@ -146,36 +144,46 @@ function Page() {
                                 Categories
                             </h2>
 
+                            {/* Mobile: one scrolling row. Desktop: vertical list with indented sub-items */}
                             <nav
                                 aria-label="Product categories"
                                 className="flex lg:flex-col gap-2 overflow-x-auto lg:overflow-visible bg-white lg:border lg:border-gray-200 lg:rounded-2xl lg:p-3 pb-2 lg:pb-3"
                             >
-                                {tabs.map((tab) => {
-                                    const isActive = active === tab.id;
-                                    return (
-                                        <button
-                                            key={tab.id}
-                                            onClick={() => setActive(tab.id)}
-                                            aria-pressed={isActive}
-                                            className={`flex items-center justify-between gap-4 shrink-0 lg:shrink whitespace-nowrap lg:whitespace-normal px-5 py-3 rounded-xl text-left font-medium transition ${
-                                                isActive
-                                                    ? "bg-[var(--main-color)] text-white"
-                                                    : "bg-[var(--background-light)] hover:bg-[var(--main-color-light)]"
-                                            }`}
-                                        >
-                                            <span className="lg:break-words lg:min-w-0">{tab.name}</span>
-                                            <span
-                                                className={`text-xs px-2 py-0.5 rounded-full shrink-0 ${
-                                                    isActive
-                                                        ? "bg-white/20"
-                                                        : "bg-white text-gray-500"
-                                                }`}
-                                            >
-                                                {tab.count}
-                                            </span>
-                                        </button>
-                                    );
-                                })}
+                                <NavButton
+                                    label="All Products"
+                                    count={allProducts.length}
+                                    active={filter === ALL}
+                                    onClick={() => setFilter(ALL)}
+                                    level="top"
+                                />
+
+                                {categories.map((cat) => (
+                                    <React.Fragment key={cat.id}>
+                                        <NavButton
+                                            label={cat.name}
+                                            count={cat.subcategories.reduce(
+                                                (sum, s) => sum + s.products.length,
+                                                0
+                                            )}
+                                            active={filter === `cat:${cat.id}`}
+                                            onClick={() => setFilter(`cat:${cat.id}`)}
+                                            level="top"
+                                        />
+
+                                        {cat.subcategories.map((sub) => (
+                                            <NavButton
+                                                key={`${cat.id}/${sub.id}`}
+                                                label={sub.name}
+                                                count={sub.products.length}
+                                                active={filter === `sub:${cat.id}/${sub.id}`}
+                                                onClick={() =>
+                                                    setFilter(`sub:${cat.id}/${sub.id}`)
+                                                }
+                                                level="sub"
+                                            />
+                                        ))}
+                                    </React.Fragment>
+                                ))}
                             </nav>
                         </div>
                     </aside>
@@ -185,10 +193,7 @@ function Page() {
                         {filtered.length > 0 ? (
                             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
                                 {filtered.map((product) => (
-                                    <ProductCard
-                                        key={`${product.categoryId}-${product.id}`}
-                                        product={product}
-                                    />
+                                    <ProductCard key={product.id} product={product} />
                                 ))}
                             </div>
                         ) : (
