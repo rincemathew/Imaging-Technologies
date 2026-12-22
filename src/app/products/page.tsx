@@ -9,6 +9,16 @@ import { categories, allProducts, type Product } from "../../../lib/products";
 const ALL = "all";
 const MAX_FEATURES = 4;
 
+const REFURBISHED = [
+    "X-Ray",
+    "C-Arm",
+    "CR",
+    "CT",
+    "MRI",
+    "Cath Lab",
+    "Ultrasound",
+];
+
 function ProductCard({ product }: { product: Product }) {
     const shown = product.features.slice(0, MAX_FEATURES);
     const extra = product.features.length - shown.length;
@@ -130,6 +140,24 @@ function Page() {
                             X-Ray Rooms and Diagnostic Imaging Solutions from trusted
                             global brands.
                         </p>
+
+                        {/* Refurbished machines */}
+                        <div className="mt-8">
+                            <p className="font-semibold mb-3">
+                                We also supply refurbished machines:
+                            </p>
+
+                            <ul className="flex flex-wrap gap-2">
+                                {REFURBISHED.map((item) => (
+                                    <li
+                                        key={item}
+                                        className="bg-white border border-gray-200 text-[var(--main-color)] px-4 py-2 rounded-full text-sm font-semibold"
+                                    >
+                                        {item}
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </section>

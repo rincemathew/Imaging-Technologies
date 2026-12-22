@@ -70,6 +70,38 @@
           ]
         }
       ]
+    },
+    {
+      "id": "critical-care",
+      "name": "Critical Care",
+      "subcategories": [
+        {
+          "id": "multi-para-monitor",
+          "name": "Multi Para Monitor",
+          "products": [
+            {
+              "id": "multi-para-monitor-12",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "Multi Para Monitor 12\"",
+              "application": "",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            }
+          ]
+        },
+        {
+          "id": "ecg-machine",
+          "name": "ECG Machine",
+          "products": [
+            {
+              "id": "ecg-12-channel",
+              "image": "/images/products/ecg-machine.png",
+              "name": "12 Channel ECG",
+              "application": "",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
