@@ -25,7 +25,7 @@ function ProductCard({ product }: { product: Product }) {
 
     return (
         <div className="bg-white rounded-3xl overflow-hidden border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
-            <div className="bg-[var(--background-light)] p-8">
+            <div className="bg-white p-8">
                 <Image
                     src={product.image}
                     alt={product.name}

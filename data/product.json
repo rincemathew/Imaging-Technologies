@@ -5,35 +5,143 @@
       "name": "Radiology",
       "subcategories": [
         {
-          "id": "x-ray",
-          "name": "X-Ray",
+          "id": "mobile-x-ray",
+          "name": "MOBILE X-Ray",
           "products": [
             {
-              "id": "mi-70hf-movx-dr",
-              "image": "/images/products/mi-70hf.png",
-              "name": "Mi 70HF MOVX DR",
-              "application": "Engineered for precision and maneuverability, delivering exceptional imaging quality at the point of care.",
+              "id": "mi-70hf-movx",
+              "image": "/products/x-ray/mi-70hf-movx.png",
+              "name": "Mi 70HF MOVX",
+              "application": "Bed Side X-ray Emergency & Radiology Room, Veterinary",
               "features": [
-                "Output: 3.5 / 4.2 KW (High Frequency)",
-                "mA range: 70 mA & 100 mA",
-                "kV range: 40 – 100 KV",
-                "Stand type: Spring balanced",
-                "DR system: 14 x 17 Konica Minolta",
-                "Console: 14\" touch screen"
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Output: 3.5 / 4.2 KW (High Frequency)", 
+                "mA: 70 mA & 100 mA (Optional)",
+                "KV: 40 to 100 KV",
+                "Stand: Spring balanced"
+              ]
+            },
+            {
+              "id": "mi-100hf-movx",
+              "image": "/products/x-ray/mi-70hf-movx.png",
+              "name": "Mi 100 MOVX",
+              "application": "Bed Side X-ray Emergency & Radiology Room, Veterinary",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Output: 3.5 / 4.2 KW (High Frequency)", 
+                "mA: 70 mA & 100 mA (Optional)",
+                "KV: 40 to 100 KV",
+                "Stand: Spring balanced"
+              ]
+            },
+            {
+              "id": "mi-100hf-mobilex",
+              "image": "/products/x-ray/mi-70-hf-mobilex.png",
+              "name": "Mi 100 MOBILEX",
+              "application": "Bed Side X-ray Emergency & Radiology Room, Veterinary",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Output: 3.5 / 4.2 KW (High Frequency)", 
+                "mA: 70 mA & 100 mA (Optional)",
+                "KV: 40 to 100 KV",
+                "Stand: Spring balanced"
+              ]
+            },
+            {
+              "id": "mi-70hf-mobilex",
+              "image": "/products/x-ray/mi-70-hf-mobilex.png",
+              "name": "Mi 70 HF MOBILEX",
+              "application": "Bed Side X-ray Emergency & Radiology Room, Veterinary",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Output: 3.5 / 4.2 KW (High Frequency)", 
+                "mA: 70 mA & 100 mA (Optional)",
+                "KV: 40 to 100 KV",
+                "Stand: Spring balanced"
               ]
             }
           ]
         },
         {
-          "id": "c-arm",
-          "name": "C-Arm",
+          "id": "mobile-dr-system",
+          "name": "MOBILE DR SYSTEM",
           "products": [
             {
-              "id": "mobile-c-arm",
-              "image": "/images/products/c-arm.png",
-              "name": "Mobile C-Arm",
+              "id": "mi-70hf-movx-dr",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "Mi 70HF MOVX DR",
               "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Integrated touch screen console for DR",
+                "'14' screen size",
+                "14 x 17 Konica Minolta make DR system"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "digital-radiography-solution",
+          "name": "DIGITAL RADIOGRAPHY SOLUTION",
+          "products": [
+            {
+              "id": "mi-70hf-movx-dr",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "Mi 70HF MOVX DR",
+              "application": "",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Integrated touch screen console for DR",
+                "'14' screen size",
+                "14 x 17 Konica Minolta make DR system"
+              ]
+            },
+            {
+              "id": "mi-70hf-movx-dr",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "Mi 70HF MOVX DR",
+              "application": "",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Integrated touch screen console for DR",
+                "'14' screen size",
+                "14 x 17 Konica Minolta make DR system"
+              ]
             }
           ]
         }
@@ -72,8 +180,8 @@
       ]
     },
     {
-      "id": "critical-care",
-      "name": "Critical Care",
+      "id": "ot-products",
+      "name": "OT Products",
       "subcategories": [
         {
           "id": "multi-para-monitor",
