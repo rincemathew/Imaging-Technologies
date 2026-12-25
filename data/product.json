@@ -38,28 +38,27 @@
                 "Feather touch control panel",
                 "Multiple APR selection",
                 "Error display on screen",
-                "Output: 3.5 / 4.2 KW (High Frequency)", 
-                "mA: 70 mA & 100 mA (Optional)",
+                "Output: 8 KW (Line Frequency)", 
+                "mA: 100 mA", 
                 "KV: 40 to 100 KV",
                 "Stand: Spring balanced"
               ]
             },
             {
-              "id": "mi-100hf-mobilex",
+              "id": "mi-100-mobilex",
               "image": "/products/x-ray/mi-70-hf-mobilex.png",
               "name": "Mi 100 MOBILEX",
               "application": "Bed Side X-ray Emergency & Radiology Room, Veterinary",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
+                "Heavy duty sturdy stand",
                 "1 KV per step variation",
                 "Feather touch control panel",
                 "Multiple APR selection",
-                "Error display on screen",
-                "Output: 3.5 / 4.2 KW (High Frequency)", 
-                "mA: 70 mA & 100 mA (Optional)",
-                "KV: 40 to 100 KV",
-                "Stand: Spring balanced"
+                "Multiple error display on screen",
+                "Output: 8KW (Line Frequency)",
+                "mA: 100mA",
+                "KV: 40 to 1 00KV ",
+                "Stand: Counter balanced "
               ]
             },
             {
@@ -68,16 +67,11 @@
               "name": "Mi 70 HF MOBILEX",
               "application": "Bed Side X-ray Emergency & Radiology Room, Veterinary",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
+                "Heavy duty sturdy stand",
                 "1 KV per step variation",
                 "Feather touch control panel",
                 "Multiple APR selection",
-                "Error display on screen",
-                "Output: 3.5 / 4.2 KW (High Frequency)", 
-                "mA: 70 mA & 100 mA (Optional)",
-                "KV: 40 to 100 KV",
-                "Stand: Spring balanced"
+                "Multiple error display on screen"
               ]
             }
           ]
@@ -110,9 +104,9 @@
           "name": "DIGITAL RADIOGRAPHY SOLUTION",
           "products": [
             {
-              "id": "mi-70hf-movx-dr",
+              "id": "aerodr-ns-konica-minolta",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
-              "name": "Mi 70HF MOVX DR",
+              "name": "AeroDR NS (KONICA MINOLTA)",
               "application": "",
               "features": [
                 "Sleek Design",
@@ -127,9 +121,66 @@
               ]
             },
             {
-              "id": "mi-70hf-movx-dr",
+              "id": "aerodr-gs-konica-minolta",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
-              "name": "Mi 70HF MOVX DR",
+              "name": "AeroDR GS (KONICA MINOLTA)",
+              "application": "",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Integrated touch screen console for DR",
+                "'14' screen size",
+                "14 x 17 Konica Minolta make DR system"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fixed-x-ray-system",
+          "name": "FIXED X-RAY SYSTEM",
+          "products": [
+            {
+              "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf1",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "Mi300 / Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
+              "application": "",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Integrated touch screen console for DR",
+                "'14' screen size",
+                "14 x 17 Konica Minolta make DR system"
+              ]
+            },
+            {
+              "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf2",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "Mi300 / Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
+              "application": "",
+              "features": [
+                "Sleek Design",
+                "Easy mobility with hand bracking",
+                "1 KV per step variation",
+                "Feather touch control panel",
+                "Multiple APR selection",
+                "Error display on screen",
+                "Integrated touch screen console for DR",
+                "'14' screen size",
+                "14 x 17 Konica Minolta make DR system"
+              ]
+            },
+            {
+              "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf3",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
               "application": "",
               "features": [
                 "Sleek Design",
