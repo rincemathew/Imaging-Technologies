@@ -71,7 +71,11 @@
                 "1 KV per step variation",
                 "Feather touch control panel",
                 "Multiple APR selection",
-                "Multiple error display on screen"
+                "Multiple error display on screen",
+                "Output: 3.5KW & 4.2KW (High Frequency)", 
+                "mA: 70mA & 100mA(optional)", 
+                "KV: 40 to 100KV", 
+                "Stand: Counter balanced " 
               ]
             }
           ]
@@ -107,34 +111,34 @@
               "id": "aerodr-ns-konica-minolta",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
               "name": "AeroDR NS (KONICA MINOLTA)",
-              "application": "",
+              "application": "General Radiography in all size hopitals, clinics, bedside, homecare & Vet",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
-                "1 KV per step variation",
-                "Feather touch control panel",
-                "Multiple APR selection",
-                "Error display on screen",
-                "Integrated touch screen console for DR",
-                "'14' screen size",
-                "14 x 17 Konica Minolta make DR system"
+                "Amorphous Silicon (A-Si) Technology",
+                "Cesium Iodide (Csl)",
+                "Available in 14\" x 17\" size",
+                "Pixel pitch of 150 microns.",
+                "Maximum Resolution - 2304 X 2800",
+                "Image storage up to 200 images",
+                "Orthopedic measurement tools",
+                "Bone Suppression (BS) Imaging tool",
+                "Approx 212 images (full charge)"
               ]
             },
             {
               "id": "aerodr-gs-konica-minolta",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
               "name": "AeroDR GS (KONICA MINOLTA)",
-              "application": "",
+              "application": "General Radiography in all size hopitals, clinics, bedside, homecare & Vet",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
-                "1 KV per step variation",
-                "Feather touch control panel",
-                "Multiple APR selection",
-                "Error display on screen",
-                "Integrated touch screen console for DR",
-                "'14' screen size",
-                "14 x 17 Konica Minolta make DR system"
+                "Amorphous Silicon (A-Si) Technology",
+                "Cesium Iodide (Csl)",
+                "Available in 10\" X 12\" I 14\" x 17\" I 17\" x 17\"",
+                "Pixel pitch of 100 microns.",
+                "Maximum Resolution - 3488 X 4256",
+                "Image storage up to 100 images",
+                "Lithium capacitor battery(inbuilt)",
+                "Battery life 7+ years",
+                "Approx 309 images (full charge)"
               ]
             }
           ]
