@@ -151,51 +151,101 @@
               "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf1",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
               "name": "Mi300 / Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
-              "application": "",
+              "application": "Applications: General purpose Radiography in all size hopitals & clinics, veterinary ",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
-                "1 KV per step variation",
+                "Indegenous make latest technologies", 
+                "high frequency generators",
                 "Feather touch control panel",
+                "KV from 40 to 125",
+                "1 KV per step variation",
                 "Multiple APR selection",
-                "Error display on screen",
-                "Integrated touch screen console for DR",
-                "'14' screen size",
-                "14 x 17 Konica Minolta make DR system"
+                "Multiple error display on screen",
+                "Ceiling free tube column stand",
+                "Horizontal bucky table",
+                "Vertical Bucky (optional)",
+                "Integrated DR system possible",
+                "Output: 300LF / 15KW / 32KW / 40KW / 52KW / 65KW / 80KW"
               ]
             },
             {
               "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf2",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
               "name": "Mi300 / Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
-              "application": "",
+              "application": "Applications: General purpose Radiography in all size hopitals & clinics, veterinary ",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
-                "1 KV per step variation",
-                "Feather touch control panel",
-                "Multiple APR selection",
-                "Error display on screen",
-                "Integrated touch screen console for DR",
-                "'14' screen size",
-                "14 x 17 Konica Minolta make DR system"
+                "Economical mechanical design with integrated DR system",
+                "Ceiling free tube column stand",
+                "Tilting Vertical Bucky(0 - 90 degree tilt)",
+                "Horizontal table with wheels",
+                "Smooth movements and easy handling",
+                "Output: 1 SKW / 32KW / 40KW / 52KW / 65KW / 80KW / 300LF"
               ]
             },
             {
               "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf3",
               "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
               "name": "Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
-              "application": "",
+              "application": "Applications: General purpose Radiography in all size hopitals & clinics, veterinary ",
               "features": [
-                "Sleek Design",
-                "Easy mobility with hand bracking",
-                "1 KV per step variation",
+                "Indegenous make latest technologies",
+                "high frequency generators",
                 "Feather touch control panel",
+                "KV from 40 to 125",
+                "1 KV per step variation",
                 "Multiple APR selection",
-                "Error display on screen",
-                "Integrated touch screen console for DR",
-                "'14' screen size",
-                "14 x 17 Konica Minolta make DR system"
+                "Multiple error display on screen",
+                "Ceiling free tube column stand",
+                "4 way/ 6 way floating bucky table",
+                "Vertical Bucky",
+                "Integrated DR system possible",
+                "Output: 1 SKW / 32KW / 40KW / 52KW / 65KW /80KW"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c-arm-system",
+          "name": "C-ARM SYSTEM",
+          "products": [
+            {
+              "id": "surgix-hd-fpd-rhd-fpd",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "SURGIX-HD FPD/ RHD FPD",
+              "application": "Applications: Orthopaedic, Urology, Neuro, Gastro, Pain Management & Veterinary ",
+              "features": [
+                "23cm x 23cm dynamic FPO",
+                "Pixel Pitch -154 µm",
+                "Matrix - 1536 x 1536 (1.SK x 1.SK)",
+                "Limiting resolution - 3.2 Ip/mm",
+                "High resolution imported grid",
+                "Laser Centering Device",
+                "27\" monitor with Split screen",
+                "LINUX based operating system",
+                "9 Operating modes & digital spot",
+                "100000 Image storage",
+                "Multiple APR selection",
+                "Ultra fast automatic brightness stabilization(ABS)",
+                "Dynamic Noise Filter (DNF)",
+                "Digital Substraction Angiography (Optional)",
+                "Output: 3.SKW & 6KW (Rotating)"
+              ]
+            },
+            {
+              "id": "surgix-hd-hq-r-hd-hq",
+              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "name": "SURGIX-HD-HQ/ R-HD-HQ ",
+              "application": "Applications: Orthopaedic, Urology, Neuro, Gastro, Pain Management & Veterinary ",
+              "features": [
+                "9\" Triple field Image Intensifier (CANON)",
+                "High resolution 1 Kx 1 K Imaging Chain",
+                "27\" monitor with Split screen",
+                "LINUX based operating system",
+                "8 Operating modes",
+                "100000 Image storage",
+                "Multiple APR selection",
+                "Ultra fast automatic brightness stabilization(ABS)",
+                "Work on Low dosage technology",
+                "Navigation Compatible"
               ]
             }
           ]
@@ -239,28 +289,89 @@
       "name": "OT Products",
       "subcategories": [
         {
-          "id": "multi-para-monitor",
-          "name": "Multi Para Monitor",
+          "id": "anesthesia-workstation",
+          "name": "ANESTHESIA WORKSTATION ",
           "products": [
             {
-              "id": "multi-para-monitor-12",
+              "id": "asteros-lite-v7",
               "image": "/images/products/multi-para-monitor.png",
-              "name": "Multi Para Monitor 12\"",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
-            }
-          ]
-        },
-        {
-          "id": "ecg-machine",
-          "name": "ECG Machine",
-          "products": [
+              "name": "Asteros Lite V7 ",
+              "application": "Applications: Orthopaedic, Gynaecology, Trauma, Ophthalmic, General Surgeries & Vet ",
+              "features": [
+                "2 Gas Based Machine",
+                "4 Tube Flowmeter Assembly",
+                "7\" Colour Screen Display (External)",
+                "Ventilation Modes: VCV",
+                "Cylinder Attachments - 1 x02, 1 xN20",
+                "Central Pipeline Attachments",
+                "Anti-Hypoxia Guard",
+                "OFWD", 
+                "Single Selecta Tee Bar for Vaporiser",
+                "Advanced Breathing System (GSM)"
+              ]
+            },
             {
-              "id": "ecg-12-channel",
-              "image": "/images/products/ecg-machine.png",
-              "name": "12 Channel ECG",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "id": "asteros-prima-v7-asteros-prima-v7-plus",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "Asteros Prima V7 / Asteros Prima V7 Plus ",
+              "application": "Applications: Orthopaedic, Gynaecology, Trauma, Ophthalmic, General Surgeries & Vet ",
+              "features": [
+                "2/3 Gas Based Machine",
+                "4/5 Tube Flowmeter Assembly",
+                "7\" Colour Screen Display (Integrated)",
+                "Ventilation Modes: VCV, SIMV, ACMV",
+                "Cylinder Attachments - 2x02, 2xN20",
+                "Central Pipeline Attachments",
+                "Auxiliary 02 Flowmeter (Integrated)",
+                "ACGO",
+                "Advanced Breathing System (GSM)",
+                "Anti-Hypoxia Guard",
+                "OFWD",
+                "Dual Selecta Tee Bar for Vaporisers"
+              ]
+            },
+            {
+              "id": "asteros-royale-v12",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "ASTEROS ROYALE V12 ",
+              "application": "Applications: Advance Orthopaedic, Paediatric, Neurosurgery, Minimally Invasive Cardiac, Cardiothoracic, Cardiovascular ",
+              "features": [
+                "3 Gas Based Machine",
+                "5-Tube Flowmeter Assembly",
+                "12.1 \"Colour Screen Display (Integrated)",
+                "Ventilation Modes: VCV, PCV, SIMV, ACMV, PSV",
+                "Cylinder Attachments - 2x02, 2xN20",
+                "Central Pipeline Attachments",
+                "Auxiliary 02 Flowmeter (Integrated)",
+                "ACGO",
+                "Advanced Breathing System (GSM)",
+                "OFWD",
+                "Dual Selecta Tee Bar for Vaporisers",
+                "Anti-Hypoxia Guard"
+              ]
+            },
+            {
+              "id": "asteros-royale-v15",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "ASTEROS ROYALE V15 ",
+              "application": "Applications: Advance Orthopaedic, Paediatric, Neurosurgery, Minimally Invasive Cardiac, Cardiothoracic, Cardiovascular ",
+              "features": [
+                "3 Gas Based Machine",
+                "Digital Flowmeters",
+                "15.6\" Colour Touch Screen Display",
+                "Ventilation Modes: VCV, PCV, PCV-VG, SIMV-VC,SIMV-PC, SIMV-VG, PSV, MAN",
+                "Electronic Gas Mixing",
+                "Electronic Hypoxic Guard",
+                "Auxiliary Flowmeter for Oxygen and Air",
+                "Modules: AGM, BIS, EtC02, Sp02 (Optional)",
+                "AGSS (Optional)",
+                "Cylinder Attachments - 2x02, 2xN20",
+                "Central Pipeline Attachments",
+                "ACGO",
+                "Advanced Breathing System (GSM)",
+                "Dual Selecta Tee Bar for Vaporisers",
+                "Central Brake"
+              ]
             }
           ]
         }
