@@ -257,26 +257,97 @@
       "name": "Critical Care",
       "subcategories": [
         {
-          "id": "multi-para-monitor",
-          "name": "Multi Para Monitor",
+          "id": "icu-ventilator",
+          "name": "ICU VENTILATOR ",
           "products": [
             {
-              "id": "multi-para-monitor-12",
+              "id": "altima",
               "image": "/images/products/multi-para-monitor.png",
-              "name": "Multi Para Monitor 12\"",
+              "name": "ALTIMA",
+              "application": "Applications: ICU, ICCU, PICU, NICU, MICU ",
+              "features": [
+                "Air Compressor Driven",
+                "Integrated Air Compressor Design",
+                "Adult+ Paediatric+ Neonatal Applications (Universal Patient Range)",
+                "15\" Colour Touch Screen Display",
+                "Minimum Tidal Volume: 2mL onwards",
+                "Ventilation Modes: VCV, PCV, SIMV, ACMV, PSV, PLV, PRVC, MMV, CPAP, Dual PAP, APRV, Backup Ventilation",
+                "Flow Sensor: Distal & Proximal",
+                "Lung Mechanics Package - RSBI, WOBi, iPEEP, PN Tools, P.01 Occlusion, Compliance & Resistance",
+                "Upgradeable to EtCO2",
+                "Graphical Display - Waveforms and Loops"
+              ]
+            },
+            {
+              "id": "optima-plus",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "OPTIMA PLUS",
+              "application": "Applications: ICU, ICCU, PICU, NICU, MICU ",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            },
+            {
+              "id": "optima",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "OPTIMA",
+              "application": "",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            },
+            {
+              "id": "transvent",
+              "image": "/images/products/multi-para-monitor.png",
+              "name": "TRANSVENT",
               "application": "",
               "features": ["Feature 1", "Feature 2", "Feature 3"]
             }
           ]
         },
         {
-          "id": "ecg-machine",
-          "name": "ECG Machine",
+          "id": "defibrillator",
+          "name": "DEFIBRILLATOR",
           "products": [
             {
-              "id": "ecg-12-channel",
+              "id": "cardimax",
               "image": "/images/products/ecg-machine.png",
-              "name": "12 Channel ECG",
+              "name": "CARDIOMAX",
+              "application": "",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            }
+          ]
+        },
+        {
+          "id": "patient-monitor",
+          "name": "PATIENT MONITOR",
+          "products": [
+            {
+              "id": "aspire",
+              "image": "/images/products/ecg-machine.png",
+              "name": "ASPIRE",
+              "application": "",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            }
+          ]
+        },
+        {
+          "id": "syringe-volumetric-infusion-pumps",
+          "name": "SYRINGE &VOLUMETRIC INFUSION PUMPS ",
+          "products": [
+            {
+              "id": "sp-101",
+              "image": "/images/products/ecg-machine.png",
+              "name": "SP 101",
+              "application": "",
+              "features": ["Feature 1", "Feature 2", "Feature 3"]
+            }
+          ]
+        },
+        {
+          "id": "volumetric-infusion-pump",
+          "name": "VOLUMETRIC INFUSION PUMP ",
+          "products": [
+            {
+              "id": "ip-100",
+              "image": "/images/products/ecg-machine.png",
+              "name": "IP 100",
               "application": "",
               "features": ["Feature 1", "Feature 2", "Feature 3"]
             }
