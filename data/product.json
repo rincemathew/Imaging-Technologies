@@ -109,7 +109,7 @@
           "products": [
             {
               "id": "aerodr-ns-konica-minolta",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/mobile-dr-syst",
               "name": "AeroDR NS (KONICA MINOLTA)",
               "application": "General Radiography in all size hopitals, clinics, bedside, homecare & Vet",
               "features": [
@@ -126,7 +126,7 @@
             },
             {
               "id": "aerodr-gs-konica-minolta",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/mobile-dr-syste",
               "name": "AeroDR GS (KONICA MINOLTA)",
               "application": "General Radiography in all size hopitals, clinics, bedside, homecare & Vet",
               "features": [
@@ -149,9 +149,9 @@
           "products": [
             {
               "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf1",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/x-ray/x-line-eco-dr-series.png",
               "name": "Mi300 / Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
-              "application": "Applications: General purpose Radiography in all size hopitals & clinics, veterinary ",
+              "application": "General purpose Radiography in all size hopitals & clinics, veterinary ",
               "features": [
                 "Indegenous make latest technologies", 
                 "high frequency generators",
@@ -169,9 +169,9 @@
             },
             {
               "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf2",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/x-ray/x-line-pro-series.png",
               "name": "Mi300 / Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
-              "application": "Applications: General purpose Radiography in all size hopitals & clinics, veterinary ",
+              "application": "General purpose Radiography in all size hopitals & clinics, veterinary ",
               "features": [
                 "Economical mechanical design with integrated DR system",
                 "Ceiling free tube column stand",
@@ -183,9 +183,9 @@
             },
             {
               "id": "mi300-mi300hf-mis500hf-mi600hf-mi800hf3",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/x-ray/x-line-advance.png",
               "name": "Mi300HF / Mi500HF / Mi600HF / Mi800HF ",
-              "application": "Applications: General purpose Radiography in all size hopitals & clinics, veterinary ",
+              "application": "General purpose Radiography in all size hopitals & clinics, veterinary ",
               "features": [
                 "Indegenous make latest technologies",
                 "high frequency generators",
@@ -209,9 +209,9 @@
           "products": [
             {
               "id": "surgix-hd-fpd-rhd-fpd",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/c-arm/surgix-hd-fpd.png",
               "name": "SURGIX-HD FPD/ RHD FPD",
-              "application": "Applications: Orthopaedic, Urology, Neuro, Gastro, Pain Management & Veterinary ",
+              "application": "Orthopaedic, Urology, Neuro, Gastro, Pain Management & Veterinary ",
               "features": [
                 "23cm x 23cm dynamic FPO",
                 "Pixel Pitch -154 µm",
@@ -232,9 +232,9 @@
             },
             {
               "id": "surgix-hd-hq-r-hd-hq",
-              "image": "/products/mobile-dr-system/mi-70hf-movx-dr.png",
+              "image": "/products/c-arm/surgix-hd-hq.png",
               "name": "SURGIX-HD-HQ/ R-HD-HQ ",
-              "application": "Applications: Orthopaedic, Urology, Neuro, Gastro, Pain Management & Veterinary ",
+              "application": "Orthopaedic, Urology, Neuro, Gastro, Pain Management & Veterinary ",
               "features": [
                 "9\" Triple field Image Intensifier (CANON)",
                 "High resolution 1 Kx 1 K Imaging Chain",
@@ -262,9 +262,9 @@
           "products": [
             {
               "id": "altima",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/critical-care/altima.png",
               "name": "ALTIMA",
-              "application": "Applications: ICU, ICCU, PICU, NICU, MICU ",
+              "application": "ICU, ICCU, PICU, NICU, MICU ",
               "features": [
                 "Air Compressor Driven",
                 "Integrated Air Compressor Design",
@@ -280,24 +280,54 @@
             },
             {
               "id": "optima-plus",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/critical-care/optima-plus.png",
               "name": "OPTIMA PLUS",
-              "application": "Applications: ICU, ICCU, PICU, NICU, MICU ",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "ICU, ICCU, PICU, NICU, MICU ",
+              "features": [
+                "Turbine Driven",
+                "Compact Design",
+                "Adult+ Paediatric+ Neonatal Applications (Universal Patient Range)",
+                "12.1 \"Colour Touch Screen Display",
+                "Minimum Tidal Volume: 2mL onwards",
+                "Ventilation Modes: VCV, PCV, SIMV, ACMV, PSV, PLV, PRVC, MMV, CPAP, Dual PAP, APRV, Backup Ventilation",
+                "Flow Sensor: Distal, Proximal & Internal",
+                "Lung Mechanics Package - RSBI, WOBi, iPEEP, PNTools, P.01 Occlusion, Compli­ance & Resistance",
+                "HFNC - High Flow Oxygen Therapy",
+                "Upgradeable to EtCO2",
+                "Graphical Display - Waveforms and Loops"
+              ]
             },
             {
               "id": "optima",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/critical-care/optima.png",
               "name": "OPTIMA",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "ICU, ICCU, PICU, NICU, MICU, SICU, Transport ",
+              "features": [
+                "Turbine Driven",
+                "Compact Design + Light Weight+ Portable",
+                "Dual Application - ICU+ Transport",
+                "Adult+ Paediatric Applications",
+                "8.4\"ColourTouch Screen Display",
+                "Minimum Tidal Volume: 20mL onwards",
+                "Ventilation Modes: VCV, PCV, SIMV, ACMV, PSV, PRVC, CPAP, Dual PAP, NIV, Backup Ventilation",
+                "Graphical Display-Waveforms and Loops"
+              ]
             },
             {
               "id": "transvent",
               "image": "/images/products/multi-para-monitor.png",
               "name": "TRANSVENT",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "Transport (Ambulances), Intra-Hospital, SICU, IC",
+              "features": [
+                "Gas Driven Ventilator",
+                "Adult+ Paediatric Applications",
+                "7\"ColourTouch Screen Display",
+                "Minimum Tidal Volume: SOmL onwards",
+                "CPR Mode of Ventilation",
+                "Ventilation Modes: V-AC, P-AC, SIMV-V, SIMV-P, IPPV, PCV, CPAP, CPR, Manual",
+                "Graphical Display-Waveforms and Loops",
+                "Battery Backup - 4 Hours"
+              ]
             }
           ]
         },
@@ -307,10 +337,20 @@
           "products": [
             {
               "id": "cardimax",
-              "image": "/images/products/ecg-machine.png",
+              "image": "/products/critical-care/cardiomax.png",
               "name": "CARDIOMAX",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "Transport (Ambulances), Intra-Hospital, SICU, IC",
+              "features": [
+                "Compact Design+ Light Weight+ Portable",
+                "Dual Application - Hospital (ICU + OR) Transport (Ambulances)",
+                "Adult+ Paediatric Applications with integrated paddles",
+                "7\" Colour Display",
+                "Integrated Thermal Printer",
+                "Sync + Non-Sync Modes",
+                "Check Mode for Manual Test",
+                "Upgradeable to AED, External Pacer, SpO2 and NIBP",
+                "Battery Backup - Upto 100 Shocks"
+              ]
             }
           ]
         },
@@ -320,10 +360,20 @@
           "products": [
             {
               "id": "aspire",
-              "image": "/images/products/ecg-machine.png",
+              "image": "/products/critical-care/aspire.png",
               "name": "ASPIRE",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "ICU, SICU, PICU, Operating Room, Transport (Ambulances)",
+              "features": [
+                "Available in 2 variants: 12.1 \" & 1 S\"TFT Display",
+                "Adult+ Paediatric+ Neonatal Applications",
+                "Modular Design for swapping modules",
+                "Parameter: SpO2, NIBP, ECG, Resp., Temp",
+                "Modules: EtCO2, Dual IBP, AGM (optional)",
+                "Upgradeable to BIS, CO, ICG, Printer, Nellcor / Massimo SpO2 (optional)",
+                "Graphical & Tabular Trends",
+                "Battery Backup - 4 Hours",
+                "Central Monitoring Systems - CMS (optional)"
+              ]
             }
           ]
         },
@@ -335,8 +385,19 @@
               "id": "sp-101",
               "image": "/images/products/ecg-machine.png",
               "name": "SP 101",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "ICU, ICCU, SICU, MICU, PICU, Operating Room, Transport (Ambulances)",
+              "features": [
+                "Wide Range of Syringes: 5ml, 10ml, 20ml, 30ml, 50/60ml",
+                "Automatic Identification of Syringe Size",
+                "Automatic Calibration of Syringe",
+                "3 Levels of Adjustable Occlusion Pressure",
+                "Integrated KVO (Keep Vein Open)",
+                "Touch Screen Display",
+                "Drug Library of 111 Drugs",
+                "Body Weight Mode of Infusion",
+                "Time Mode of Infusion",
+                "Battery Backup - 6 Hours"
+              ]
             }
           ]
         },
@@ -348,8 +409,21 @@
               "id": "ip-100",
               "image": "/images/products/ecg-machine.png",
               "name": "IP 100",
-              "application": "",
-              "features": ["Feature 1", "Feature 2", "Feature 3"]
+              "application": "ICU, ICCU, SICU, MICU, PICU, Operating Room, Transport (Ambulances)",
+              "features": [
+                "Smart Pulse Compensation",
+                "Compatible to any make of IV Set",
+                "Adjustable Occlusion Pressure",
+                "Integrated KVO (Keep Vein Open)",
+                "Integrated Ultrasonic Bubble Detection",
+                "Flow Rate Mode of Infusion",
+                "Drip Mode of Infusion",
+                "Battery Backup - 8 Hours",
+                "Upgradeable to CO, ICG, Printer, Nellcor /Massimo SpO2(optional)",
+                "Graphical & Tabular Trends",
+                "Battery Backup - 4 Hours",
+                "Central Monitoring Systems (CMS)"
+              ]
             }
           ]
         }
@@ -365,9 +439,9 @@
           "products": [
             {
               "id": "asteros-lite-v7",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/ot-products/asteros-lite-v7.png",
               "name": "Asteros Lite V7 ",
-              "application": "Applications: Orthopaedic, Gynaecology, Trauma, Ophthalmic, General Surgeries & Vet ",
+              "application": "Orthopaedic, Gynaecology, Trauma, Ophthalmic, General Surgeries & Vet ",
               "features": [
                 "2 Gas Based Machine",
                 "4 Tube Flowmeter Assembly",
@@ -383,9 +457,9 @@
             },
             {
               "id": "asteros-prima-v7-asteros-prima-v7-plus",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/ot-products/asteros-prima-v7.png",
               "name": "Asteros Prima V7 / Asteros Prima V7 Plus ",
-              "application": "Applications: Orthopaedic, Gynaecology, Trauma, Ophthalmic, General Surgeries & Vet ",
+              "application": "Orthopaedic, Gynaecology, Trauma, Ophthalmic, General Surgeries & Vet ",
               "features": [
                 "2/3 Gas Based Machine",
                 "4/5 Tube Flowmeter Assembly",
@@ -403,9 +477,9 @@
             },
             {
               "id": "asteros-royale-v12",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/ot-products/asteros-royale-v12.png",
               "name": "ASTEROS ROYALE V12 ",
-              "application": "Applications: Advance Orthopaedic, Paediatric, Neurosurgery, Minimally Invasive Cardiac, Cardiothoracic, Cardiovascular ",
+              "application": "Advance Orthopaedic, Paediatric, Neurosurgery, Minimally Invasive Cardiac, Cardiothoracic, Cardiovascular ",
               "features": [
                 "3 Gas Based Machine",
                 "5-Tube Flowmeter Assembly",
@@ -423,9 +497,9 @@
             },
             {
               "id": "asteros-royale-v15",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/ot-products/asteros-royale-v15-pro.png",
               "name": "ASTEROS ROYALE V15 ",
-              "application": "Applications: Advance Orthopaedic, Paediatric, Neurosurgery, Minimally Invasive Cardiac, Cardiothoracic, Cardiovascular ",
+              "application": "Advance Orthopaedic, Paediatric, Neurosurgery, Minimally Invasive Cardiac, Cardiothoracic, Cardiovascular ",
               "features": [
                 "3 Gas Based Machine",
                 "Digital Flowmeters",
