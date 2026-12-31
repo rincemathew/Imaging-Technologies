@@ -188,11 +188,11 @@ export default function page() {
                             </div>
 
                             <h3 className="text-2xl font-bold">
-                                Mr. Jobish
+                                Mr. Jobish Bhaskar
                             </h3>
 
                             <p className="text-[var(--main-color)] font-semibold mt-2 mb-4">
-                                Operations & Technical Lead
+                                Operations & Technical Head
                             </p>
 
                             <p className="text-gray-600 leading-relaxed mb-6">
