@@ -109,7 +109,7 @@
           "products": [
             {
               "id": "aerodr-ns-konica-minolta",
-              "image": "/products/mobile-dr-syst",
+              "image": "/products/critical-care/aerodr-ns.png",
               "name": "AeroDR NS (KONICA MINOLTA)",
               "application": "General Radiography in all size hopitals, clinics, bedside, homecare & Vet",
               "features": [
@@ -126,7 +126,7 @@
             },
             {
               "id": "aerodr-gs-konica-minolta",
-              "image": "/products/mobile-dr-syste",
+              "image": "/products/critical-care/aerodr-gs.png",
               "name": "AeroDR GS (KONICA MINOLTA)",
               "application": "General Radiography in all size hopitals, clinics, bedside, homecare & Vet",
               "features": [
@@ -315,7 +315,7 @@
             },
             {
               "id": "transvent",
-              "image": "/images/products/multi-para-monitor.png",
+              "image": "/products/critical-care/transvent.png",
               "name": "TRANSVENT",
               "application": "Transport (Ambulances), Intra-Hospital, SICU, IC",
               "features": [
@@ -379,11 +379,11 @@
         },
         {
           "id": "syringe-volumetric-infusion-pumps",
-          "name": "SYRINGE &VOLUMETRIC INFUSION PUMPS ",
+          "name": "SYRINGE &VOLUMETRIC INFUSION PUMPS",
           "products": [
             {
               "id": "sp-101",
-              "image": "/images/products/ecg-machine.png",
+              "image": "/products/critical-care/sp101.png",
               "name": "SP 101",
               "application": "ICU, ICCU, SICU, MICU, PICU, Operating Room, Transport (Ambulances)",
               "features": [
@@ -407,7 +407,7 @@
           "products": [
             {
               "id": "ip-100",
-              "image": "/images/products/ecg-machine.png",
+              "image": "/products/critical-care/ip-100.png",
               "name": "IP 100",
               "application": "ICU, ICCU, SICU, MICU, PICU, Operating Room, Transport (Ambulances)",
               "features": [
